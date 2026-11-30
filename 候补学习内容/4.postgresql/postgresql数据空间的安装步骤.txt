@@ -28,3 +28,4 @@ systemctl status postgresql-14
 #修改密码
 ALTER USER postgres WITH PASSWORD '123456';
 
+1
